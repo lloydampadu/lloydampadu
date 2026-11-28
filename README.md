@@ -7,8 +7,8 @@ Full-stack developer and UI/UX designer in **Accra, Ghana**. I design and build 
 - 🎨 **Design:** user flows, responsive UI, accessibility, design systems
 - 🎓 Studying BSc Computer Science (University of the People)
 
-## Work I've led at Snrael
-Client code is private; these are live projects I designed and built through my studio, Snrael.
+## Work I've led
+Client code is private; these are live projects I designed and built, mostly through my studio, Snrael.
 
 | Project | What it is |
 |---|---|
